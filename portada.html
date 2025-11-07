@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Virtual 360</title>
+    <link rel="stylesheet" href="tour.css">
+</head>
+<body class="portada-body">
+    <div class="portada-container">
+        <h1>Tour 360</h1>
+        <h2>Afrikaans Church </h2>
+        <button id="iniciar-tour" class="btn-principal">
+            Iniciar Recorrido
+        </button>
+        
+        <div class="portada-info">
+            <p>Universidad CENFOTEC /// Caleb Barrantes</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('iniciar-tour').onclick = function() {
+            window.location.href = 'tour.html';
+        };
+    </script>
+</body>
+</html>
